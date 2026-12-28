@@ -1,0 +1,10 @@
+*.dll
+*.exe
+*.pdb
+*.lib
+*.obj
+bin/
+obj/
+dist/
+.DS_Store
+/release/
